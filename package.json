@@ -1,0 +1,16 @@
+{
+  "name": "annual-eval-script",
+  "version": "1.0.0",
+  "main": "self-eval-script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@slack/web-api": "^7.8.0",
+    "dotenv": "^16.4.7",
+    "openai": "^4.77.0"
+  }
+}
